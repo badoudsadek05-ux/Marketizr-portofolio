@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketizr | فيديوهات إعلانية بأسلوب UGC</title>
+<meta name="description" content="وكالة Marketizr: شاهد نماذج من فيديوهات UGC واسمع آراء العملاء، ثم تواصل معنا.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f8f4;--card:#fff;--ink:#10261a;--muted:#4d6557;--green:#12833f;--deep:#0b3d24;--lime:#b8f06a;--line:#d5e5da}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0a1710;--card:#11241a;--ink:#e8f4ec;--muted:#a3bcae;--line:#22402f}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:Alexandria,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+header{background:var(--deep);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;direction:ltr}
+.brand img{height:44px;width:44px;object-fit:contain;border-radius:10px;background:#fff}
+a{color:inherit}
+.btn{display:inline-block;background:var(--lime);color:#0b3d24;text-decoration:none;font:600 1rem Alexandria,Tahoma,sans-serif;padding:10px 22px;border:0;border-radius:999px;cursor:pointer}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.hero{display:grid;justify-items:start;gap:16px;padding:40px 0 64px}
+h1{font-size:clamp(2rem,6vw,3.6rem);font-weight:800;line-height:1.35}
+.hero p{margin:18px 0 28px;font-size:1.1rem;color:#d3e8da;max-width:34em}
+.hero video{border:6px solid var(--lime);border-radius:28px}
+video{width:100%;aspect-ratio:9/16;background:#000;object-fit:contain;display:block}
+section{padding:56px 0}
+h2{font-size:clamp(1.5rem,4vw,2.2rem);margin-bottom:24px;line-height:1.4}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+figure{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+figcaption{padding:10px 14px;font-weight:600}
+.audios{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+.audios figure{padding:12px}
+audio{width:100%}
+.shots{align-items:start}
+.shots img{width:100%;display:block;cursor:zoom-in}
+dialog{margin:auto;border:0;background:transparent;max-width:94vw;max-height:94vh}
+dialog img{max-width:100%;max-height:90vh;display:block}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+.body{display:grid;gap:10px;justify-items:center;padding:20px 12px;text-align:center}
+.body p{color:var(--muted)}
+.body .btn{background:var(--green);color:#fff}
+.note{color:var(--muted);font-size:.95rem;padding:0 14px 10px}
+figure{align-self:start;overflow-wrap:anywhere}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+footer .actions{justify-content:center;margin-top:10px}
+.wa{background:var(--green);color:#fff}
+.ghost{background:transparent;color:#fff;border:2px solid var(--lime)}
+footer{background:var(--deep);color:#d3e8da;text-align:center;padding:24px}
+@media (max-width:760px){
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .audios,.shots{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <!-- الشعار: assets/logo/IMG_0480.JPG -->
+    <div class="brand"><img src="assets/logo/IMG_0480.JPG" alt="" onerror="this.remove()"><span>Marketizr</span></div>
+    <a class="btn" href="#contact">تواصل معنا</a>
+  </nav>
+  <div class="wrap hero">
+    <div>
+      <h1>منتجك في فيديو يتكلم بلغة الناس</h1>
+      <p>Marketizr وكالة تقدّم فيديوهات إعلانية بأسلوب UGC. شاهد نماذج من أعمالنا واسمع ما قاله عملاؤنا.</p>
+      <a class="btn" href="#work">شاهد الأعمال</a>
+    </div>
+    <a class="btn ghost" href="#contact">تواصل معنا</a>
+  </div>
+</header>
+
+<main>
+<section id="work" class="wrap">
+  <h2>من أعمالنا</h2>
+  <div class="grid" id="videos"></div>
+</section>
+
+<section id="reviews" class="wrap">
+  <h2>آراء العملاء</h2>
+  <div class="audios" id="audios"></div>
+  <div class="grid shots" id="messages"></div>
+</section>
+
+<section id="contact" class="wrap">
+  <h2>تواصل معنا</h2>
+  <div class="actions"><a class="btn" href="tel:+213773563174">اتصل بنا</a><a class="btn wa" href="https://wa.me/213773563174" target="_blank" rel="noopener">واتساب</a></div>
+</section>
+</main>
+
+<footer>
+  <p>Marketizr</p>
+  <div class="actions"><a class="btn" href="tel:+213773563174">اتصل بنا</a><a class="btn wa" href="https://wa.me/213773563174" target="_blank" rel="noopener">واتساب</a></div>
+</footer>
+<dialog id="zoom" aria-label="عرض الرسالة" onclick="this.close()"><img alt="رسالة مكبّرة"></dialog>
+
+<script>
+/* ===== عدّل المحتوى هنا =====
+   بعد النشر: عدّل هذا الملف في GitHub (زر القلم) ثم Commit، فيعيد Netlify النشر
+   إن كان مربوطًا بالمستودع. وإلا ارفع المجلد من جديد في Netlify.
+   src: مسار بجانب index.html أو رابط مباشر للملف أو Base64 (رابط صفحة Drive لا يعمل).
+   اتركه "" لعرض البطاقة بالعنوان والملخص فقط. note: الملخص أسفل العنوان. */
+const MARKETIZR_MEDIA = [
+    { title: "BoostPower", type: "video", src: "assets/videos/BoostPower UGC Tarek 2.mp4", note: "فيديو بأسلوب UGC" },
+    { title: "آلة عدّ النقود 1", type: "video", src: "assets/videos/Compteuse de billiet 1.mp4", note: "فيديو بأسلوب UGC" },
+    { title: "آلة عدّ النقود 2", type: "video", src: "assets/videos/Compteuse de billiet 2.mp4", note: "فيديو بأسلوب UGC" },
+    { title: "Nexeo", type: "video", src: "assets/videos/Nexeo.mp4", note: "فيديو بأسلوب UGC" },
+    { title: "حقيبة", type: "video", src: "assets/videos/Sac 2.mp4", note: "فيديو بأسلوب UGC" },
+    { title: "Nwader", type: "video", src: "assets/videos/UGC Nwader 2.mp4", note: "فيديو بأسلوب UGC" },
+    { title: "تسجيل صوتي 1", type: "audio", src: "audio-01.mp4", note: "رأي صوتي من أحد عملائنا" },
+    { title: "تسجيل صوتي 2", type: "audio", src: "audio-02.mp4", note: "رأي صوتي من أحد عملائنا" },
+    { title: "رسالة من عميل 1", type: "image", src: "msg-01.jpg", note: "لقطة من رسالة عميل" },
+    { title: "رسالة من عميل 2", type: "image", src: "msg-02.jpg", note: "لقطة من رسالة عميل" },
+    { title: "رسالة من عميل 3", type: "image", src: "msg-03.jpg", note: "لقطة من رسالة عميل" }
+];
+
+// بناء البطاقات
+for (const item of MARKETIZR_MEDIA) {
+  const fig = document.createElement('figure');
+  const cap = Object.assign(document.createElement('figcaption'), { textContent: item.title });
+  const note = Object.assign(document.createElement('p'), { className: 'note', textContent: item.note });
+  fig.append(cap, note);
+  if (item.src) {
+    const m = document.createElement({ video: 'video', audio: 'audio', image: 'img' }[item.type]);
+    if (item.type === 'image') { m.alt = item.title; m.tabIndex = 0; }
+    else { m.controls = true; m.preload = 'metadata'; m.setAttribute('playsinline', ''); }
+    m.onerror = () => m.remove(); // ملف غير متاح: تبقى البطاقة نظيفة
+    m.src = item.src;
+    fig.append(m);
+  }
+  document.getElementById({ video: 'videos', audio: 'audios', image: 'messages' }[item.type]).append(fig);
+}
+
+// تشغيل وسيط واحد فقط في كل مرة
+document.addEventListener('play', e => {
+  document.querySelectorAll('video,audio').forEach(m => { if (m !== e.target) m.pause(); });
+}, true);
+
+// تكبير لقطات الرسائل
+const zoom = document.getElementById('zoom');
+document.querySelectorAll('.shots img').forEach(img => {
+  const open = () => { zoom.firstElementChild.src = img.src; zoom.showModal(); };
+  img.onclick = open;
+  img.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); open(); } };
+});
+
+</script>
+</body>
+</html>
